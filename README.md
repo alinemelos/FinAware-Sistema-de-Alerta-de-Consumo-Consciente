@@ -5,7 +5,7 @@ Ele detecta quando o usuário acessa sites de consumo (como iFood, Mercado Livre
 
 ---
 
-## ⚙️ Funcionalidades
+## Funcionalidades
 
 - Monitora as janelas abertas no computador.  
 - Exibe um alerta estilizado quando o usuário acessa sites de compras.  
